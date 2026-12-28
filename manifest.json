@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "kind": "zhice-rt-base",
+ "base_format": 6,
+ "app_min": "6.0.0",
+ "version": "6.0.0",
+ "as_of": "2026-12-28",
+ "built_at": "2026-12-28 18:29:46",
+ "total_bytes": 15356413,
+ "documents": {
+  "nE": 2917,
+  "nA": 5252
+ },
+ "files": {
+  "base.json": {
+   "size": 247170,
+   "sha256": "5ab89b42fc2aeccbd30f1495794747547836a4aef86717af946f9fb92ab67ccd"
+  },
+  "base.bin": {
+   "size": 13231588,
+   "sha256": "87977577efd0f6a11863abe1fcb43cdbc1aa81c68ed6822584291876a59f30c6"
+  },
+  "models.json": {
+   "size": 1877655,
+   "sha256": "589592070e817e9dc36f1894d309f0eaf1b7689c0b09f40e634931c69324456b"
+  }
+ },
+ "notes": "智策AI量化 v6 实时数据库基准包：截至 2026-12-28 收盘的全市场后复权价量窗口、2917 只候选股与双周期 LightGBM 模型（5252 只全市场）。"
+}
