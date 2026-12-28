@@ -1,29 +1,29 @@
 {
  "schema": 1,
  "kind": "zhice-rt-base",
- "base_format": 6,
- "app_min": "6.0.0",
- "version": "6.0.0",
+ "base_format": 7,
+ "app_min": "6.1.0",
+ "version": "6.1.0",
  "as_of": "2026-12-28",
- "built_at": "2026-12-28 18:29:46",
- "total_bytes": 15356413,
+ "built_at": "2026-12-28 20:38:57",
+ "total_bytes": 14215928,
  "documents": {
-  "nE": 2917,
-  "nA": 5252
+  "nE": 2915,
+  "nA": 5576
  },
  "files": {
   "base.json": {
-   "size": 247170,
-   "sha256": "5ab89b42fc2aeccbd30f1495794747547836a4aef86717af946f9fb92ab67ccd"
+   "size": 362054,
+   "sha256": "dcbb28204afa57920c6ee1ff988903c0263760a837027494b7c281e9baf96127"
   },
   "base.bin": {
-   "size": 13231588,
-   "sha256": "87977577efd0f6a11863abe1fcb43cdbc1aa81c68ed6822584291876a59f30c6"
+   "size": 13551428,
+   "sha256": "84718fe9df982c68bb2ebb6b971a686529bdb87cfdf25be8b4011aa49d2f66da"
   },
   "models.json": {
-   "size": 1877655,
-   "sha256": "589592070e817e9dc36f1894d309f0eaf1b7689c0b09f40e634931c69324456b"
+   "size": 302446,
+   "sha256": "9050b72cb70096d4c0874a95f992da9e11054fbcd1ac24537e2eb18fd4805a7a"
   }
  },
- "notes": "智策AI量化 v6 实时数据库基准包：截至 2026-12-28 收盘的全市场后复权价量窗口、2917 只候选股与双周期 LightGBM 模型（5252 只全市场）。"
+ "notes": "智策AI量化 v6.1.0 基准包：截至 2026-12-28 收盘的全市场后复权价量窗口、2915 只候选股（51 基础因子 + pdf_score 先验，52 维双周期集成模型；含林奇公式 ROE/股息率/PE 基本面，全市场 5576 只）。"
 }
