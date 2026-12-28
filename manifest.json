@@ -5,7 +5,7 @@
  "app_min": "6.3.0",
  "version": "6.3.0",
  "as_of": "2026-12-28",
- "built_at": "2026-12-28 22:31:19",
+ "built_at": "2026-12-28 23:01:42",
  "total_bytes": 20727375,
  "documents": {
   "nE": 2915,
@@ -14,7 +14,7 @@
  "files": {
   "base.json": {
    "size": 489722,
-   "sha256": "871641895c0a34c0fa9bad8bf27910ff32c31018002c26edff44c945e352957b"
+   "sha256": "3a560b381765ab2740e705e1039b0496ae112cc8ad04435c2337a1ddea88019c"
   },
   "base.bin": {
    "size": 20229756,
