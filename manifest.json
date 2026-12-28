@@ -2,10 +2,10 @@
  "schema": 1,
  "kind": "zhice-rt-base",
  "base_format": 7,
- "app_min": "6.1.0",
- "version": "6.1.0",
+ "app_min": "6.1.1",
+ "version": "6.1.1",
  "as_of": "2026-12-28",
- "built_at": "2026-12-28 20:51:13",
+ "built_at": "2026-12-28 20:59:20",
  "total_bytes": 14080498,
  "documents": {
   "nE": 2915,
@@ -14,7 +14,7 @@
  "files": {
   "base.json": {
    "size": 362210,
-   "sha256": "2e1dd9ffe0d48bd62204b41e5d3abf2e191114bd6b44506c96e64f2184326a4f"
+   "sha256": "06117a5151067a662d4f5662923084e63309fd2aff03282e331915cd834d9863"
   },
   "base.bin": {
    "size": 13551428,
@@ -22,7 +22,7 @@
   },
   "models.json": {
    "size": 166860,
-   "sha256": "b9e52ae878333357e0fe4bb6c7358442d9b167ee17d855b4e956264580241b28"
+   "sha256": "f17aab30451f5cd3e8d4686fe0ca1c3c25864f9985a73e52958dda7417a0be9c"
   }
  },
  "notes": "智策AI量化 v6.1.0 基准包：截至 2026-12-28 收盘的全市场后复权价量窗口、2915 只候选股（51 基础因子 + pdf_score 先验，52 维双周期集成模型；含林奇公式 ROE/股息率/PE 基本面，全市场 5576 只）。"
