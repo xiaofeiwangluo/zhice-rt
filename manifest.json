@@ -1,29 +1,29 @@
 {
  "schema": 1,
  "kind": "zhice-rt-base",
- "base_format": 8,
- "app_min": "6.2.0",
- "version": "6.2.0",
+ "base_format": 9,
+ "app_min": "6.3.0",
+ "version": "6.3.0",
  "as_of": "2026-12-28",
- "built_at": "2026-12-28 21:55:16",
- "total_bytes": 20726791,
+ "built_at": "2026-12-28 22:31:19",
+ "total_bytes": 20727375,
  "documents": {
   "nE": 2915,
   "nA": 5576
  },
  "files": {
   "base.json": {
-   "size": 489397,
-   "sha256": "c8af095599e86e94efb797ca02cfcd72654abc943a6734ab19e9224ede4f8434"
+   "size": 489722,
+   "sha256": "871641895c0a34c0fa9bad8bf27910ff32c31018002c26edff44c945e352957b"
   },
   "base.bin": {
    "size": 20229756,
-   "sha256": "11958ce4035c8a8c1f83f49c692b0a6b1ee5ca927870ba20cc63c0eda813298b"
+   "sha256": "3f586c1a69008f0e1015c22c73a0923f541b8cb95a9c1b621935cca1a6910684"
   },
   "models.json": {
-   "size": 7638,
-   "sha256": "1a2234361ab7e929ec3f878a0de59701daaccdbd7b9ca900132d319e2281ee07"
+   "size": 7897,
+   "sha256": "e33262a2c4cc5bebe902fb1777609f4869e16e91a7e837b4868b604486b96b27"
   }
  },
- "notes": "智策AI量化 v6.2.0 基准包：截至 2026-12-28 收盘的 2915 只候选股（69 基础因子 + 6 申万板块因子 + pdf_score=76 维；510300含分红基准；含林奇/板块估值/ROE/股息率基本面，全市场 5576 只）。"
+ "notes": "智策AI量化 v6.3.0 基准包：截至 2026-12-28 收盘的 2915 只候选股（69 基础因子 + 6 申万板块因子 + pdf_score=76 维；510300含分红基准；近5年滚动样本外评估 + 最近5年 isotonic 校准；训练/校准含2022-2026退市A股196只修复幸存者偏差；全市场在市 5576 只）。"
 }
